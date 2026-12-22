@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "@angular/build": "^21.2.8",
-    "@angular/cli": "^21.2.8",
+    "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^21.2.0",
     "@tailwindcss/postcss": "^4.1.12",
     "@types/express": "^5.0.6",
